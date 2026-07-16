@@ -1,32 +1,440 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ar" dir="rtl">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>عبد النافع المحمد | مطور ومبرمج مواقع إلكترونية</title>
-    <style>
-        body { font-family: Arial, sans-serif; background-color: #f4f7f6; color: #333; margin: 0; padding: 20px; text-align: center; }
-        .container { max-width: 600px; background: white; margin: 50px auto; padding: 30px; border-radius: 10px; box-shadow: 0 4px 15px rgba(0,0,0,0.1); }
-        h1 { color: #007bff; margin-bottom: 5px; }
-        p { font-size: 1.1em; line-height: 1.6; }
-        .links { margin-top: 30px; }
-        .btn { display: inline-block; background: #333; color: white; padding: 10px 20px; margin: 10px; text-decoration: none; border-radius: 5px; font-weight: bold; transition: 0.3s; }
-        .btn-linkedin { background: #0077b5; }
-        .btn:hover { opacity: 0.8; }
-    </style>
-</head>
-<body>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>عبد النافع محمد | مطوّر Full Stack متخصص Laravel</title>
+    <meta
+      name="description"
+      content="عبد النافع محمد، مطوّر Full Stack بخبرة 5+ سنوات في Laravel وReact وPHP. بروتوفوليو يضم أبرز المشاريع والتقنيات."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Tajawal:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- شريط التنقل -->
+    <header class="navbar" id="navbar">
+      <div class="nav-container">
+        <a href="#home" class="logo">ع<span>.</span>م</a>
+        <nav class="nav-links">
+          <a href="#about">نبذة عني</a>
+          <a href="#skills">المهارات</a>
+          <a href="#experience">الخبرة</a>
+          <a href="#projects">المشاريع</a>
+          <a href="#contact">تواصل</a>
+        </nav>
+        <div class="nav-actions">
+          <a href="en/index.html" class="lang-switch">EN</a>
+          <a href="#contact" class="btn-primary small">توظيفني</a>
+        </div>
+        <button class="menu-toggle" id="menuToggle" aria-label="القائمة">
+          ☰
+        </button>
+      </div>
+    </header>
 
-<div class="container">
-    <h1>عبد النافع المحمد</h1>
-    <h3>مطور برمجيات ومواقع إلكترونية</h3>
-    <p>أهلاً بك في صفحتي الشخصية. أنا مبرمج ومطور مواقع إلكترونية من مدينة منبج - حلب - سوريا، أعمل على بناء حلول برمجية ومنصات تجارة إلكترونية متكاملة وتطوير الواقع التقني محلياً.</p>
-    
-    <div class="links">
-        <a href="https://www.linkedin.com/in/abdulnafea-muhammad-039602124/" target="_blank" class="btn btn-linkedin">الملف الشخصي على LinkedIn</a>
-        <a href="https://github.com/alsa7err90" target="_blank" class="btn">معرض الأعمال على GitHub</a>
-    </div>
-</div>
+    <!-- الواجهة الرئيسية -->
+    <section class="hero" id="home">
+      <div class="hero-bg"></div>
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <span class="badge">متاح للعمل الحر</span>
+          <h1>عبد النافع <span class="accent">محمد</span></h1>
+          <h2 class="role">
+            مطوّر Full Stack متخصص في <span class="accent2">Laravel</span> &amp;
+            React
+          </h2>
+          <p class="lead">
+            خبرة تزيد عن 5 سنوات في بناء تطبيقات ويب قابلة للتوسّع وفعّالة، من
+            تطوير الواجهة الخلفية إلى دمج بوابات الدفع وحلول التجارة
+            الإلكترونية.
+          </p>
+          <div class="hero-cta">
+            <a href="#projects" class="btn-primary">استعرض مشاريعي</a>
+            <a href="#contact" class="btn-ghost">تواصل معي</a>
+          </div>
+          <div class="hero-social">
+            <a
+              href="https://github.com/alsa7err90"
+              target="_blank"
+              rel="noopener"
+              >GitHub</a
+            >
+            <a
+              href="https://linkedin.com/in/abdulnafea"
+              target="_blank"
+              rel="noopener"
+              >LinkedIn</a
+            >
+            <a href="mailto:abdulnafea904@gmail.com">البريد</a>
+          </div>
+        </div>
+        <div class="hero-card">
+          <div class="avatar">
+            <span>ع.م</span>
+          </div>
+          <ul class="quick-facts">
+            <li><strong>الموقع:</strong> سوريا — حلب</li>
+            <li><strong>الخبرة:</strong> +5 سنوات</li>
+            <li><strong>التخصص:</strong> Laravel / PHP</li>
+            <li><strong>الهاتف:</strong> +963 992 759 991</li>
+          </ul>
+        </div>
+      </div>
+    </section>
 
-</body>
+    <!-- نبذة عني -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-head">
+          <span class="kicker">نبذة عني</span>
+          <h2>مطوّر يعشق بناء حلول برمجية حقيقية</h2>
+        </div>
+        <div class="about-grid">
+          <div class="about-text">
+            <p>
+              أنا مطوّر Full Stack متخصص في Laravel، أبني منذ أكثر من 5 سنوات
+              تطبيقات ويب موثوقة وقابلة للتوسّع. أتقن تطوير الواجهة الخلفية بـ
+              PHP وLaravel، وأبني واجهات مستخدم سلسة باستخدام HTML, CSS,
+              JavaScript وReact.
+            </p>
+            <p>
+              عملت مع عملاء محليين ودوليين على منصات تجارة إلكترونية، وتطبيقات
+              توصيل، وحلول دفع إلكتروني، وأنظمة إدارية. أهتم بنظافة الكود،
+              وأنماط التصميم، ومبادئ SOLID، وتحسين أداء التطبيقات.
+            </p>
+            <div class="stats">
+              <div class="stat">
+                <span class="num">5+</span><span class="lbl">سنوات خبرة</span>
+              </div>
+              <div class="stat">
+                <span class="num">15+</span><span class="lbl">مشروع منجز</span>
+              </div>
+              <div class="stat">
+                <span class="num">4</span><span class="lbl">دول عملت بها</span>
+              </div>
+            </div>
+          </div>
+          <div class="about-side">
+            <div class="side-box">
+              <h4>أبرز اهتماماتي</h4>
+              <ul class="tags">
+                <li>API Development</li>
+                <li>Payment Integration</li>
+                <li>Performance Tuning</li>
+                <li>Clean Architecture</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- المهارات -->
+    <section class="section alt" id="skills">
+      <div class="container">
+        <div class="section-head">
+          <span class="kicker">المهارات التقنية</span>
+          <h2>الأدوات التي أتقنها</h2>
+        </div>
+        <div class="skills-grid">
+          <div class="skill-card">
+            <h3>Backend</h3>
+            <ul class="tags">
+              <li>PHP</li>
+              <li>Laravel</li>
+              <li>RESTful APIs</li>
+              <li>MVC</li>
+              <li>OOP</li>
+            </ul>
+          </div>
+          <div class="skill-card">
+            <h3>Frontend</h3>
+            <ul class="tags">
+              <li>HTML</li>
+              <li>CSS</li>
+              <li>JavaScript</li>
+              <li>React</li>
+              <li>Tailwind</li>
+              <li>Bootstrap</li>
+            </ul>
+          </div>
+          <div class="skill-card">
+            <h3>قواعد البيانات</h3>
+            <ul class="tags">
+              <li>MySQL</li>
+              <li>Database Design</li>
+              <li>Query Optimization</li>
+            </ul>
+          </div>
+          <div class="skill-card">
+            <h3>أدوات وتقنيات</h3>
+            <ul class="tags">
+              <li>Git</li>
+              <li>GitHub</li>
+              <li>Payment Gateways</li>
+              <li>Third-party APIs</li>
+            </ul>
+          </div>
+          <div class="skill-card">
+            <h3>هندسة البرمجيات</h3>
+            <ul class="tags">
+              <li>Clean Code</li>
+              <li>Design Patterns</li>
+              <li>SOLID</li>
+            </ul>
+          </div>
+          <div class="skill-card">
+            <h3>مهارات عامة</h3>
+            <ul class="tags">
+              <li>Problem Solving</li>
+              <li>Debugging</li>
+              <li>Teamwork</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- الخبرة -->
+    <section class="section" id="experience">
+      <div class="container">
+        <div class="section-head">
+          <span class="kicker">الخبرة المهنية</span>
+          <h2>مسيرتي العملية</h2>
+        </div>
+        <div class="timeline">
+          <div class="timeline-item">
+            <span class="year">2024 — الآن</span>
+            <h3>مطوّر Full Stack حرّ</h3>
+            <p>
+              مشاريع متعددة للعملاء: منصات منتجات رقمية، حلول دفع إلكتروني
+              (PotiPay)، ونظام إدارة توصيل (PotiGo). التركيز على بنية قابلة
+              للتوسّع ودمج الدفع.
+            </p>
+          </div>
+          <div class="timeline-item">
+            <span class="year">2023 — 8 أشهر</span>
+            <h3>مطوّر Backend — Marhaba Iraq (العراق)</h3>
+            <p>
+              ضمن فريق تطوير تطبيق حجز تكاسي. تطوير الـ API، تصميم قواعد
+              البيانات، ومنطق العمل الأساسي لإدارة الرحلات والمستخدمين بـ
+              Laravel.
+            </p>
+          </div>
+          <div class="timeline-item">
+            <span class="year">2022 — 6 أشهر</span>
+            <h3>عضو فريق دعم — الحلول الواقعية RS4IT (السعودية)</h3>
+            <p>
+              دعم فني وصيانة أنظمة قائمة، مراقبة النظام، وتصحيح الأخطاء بالتعاون
+              مع فرق التطوير.
+            </p>
+          </div>
+          <div class="timeline-item">
+            <span class="year">2016 — 2022</span>
+            <h3>مطوّر Full Stack حرّ</h3>
+            <p>
+              مشاريع متنوعة لعملاء محليين: منصات تجارة إلكترونية ومواقع خدمية،
+              مدرسة مدعومة بالذكاء الصناعي , منشئ سيرة ذاتية بالذكاء الصناعي
+              والعديد من المشاريع التي لايسع ذكرها هنا
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- المشاريع -->
+    <section class="section alt" id="projects">
+      <div class="container">
+        <div class="section-head">
+          <span class="kicker">أبرز المشاريع</span>
+          <h2>أعمالٌ أنجزتُها</h2>
+        </div>
+        <div class="projects-grid">
+          <article class="project-card">
+            <div class="project-top">
+              <span class="tag-pill"> سيرة ذاتية ب AI</span>
+            </div>
+            <h3>منصة انشاء cv بالذكاء الصناعي</h3>
+            <a
+              href="https://www.cv-ai.vip/"
+              target="_blank"
+              rel="noopener"
+              class="project-link"
+              >زيارة الموقع ←</a
+            >
+          </article>
+          <article class="project-card">
+            <div class="project-top"><span class="tag-pill">خدمي</span></div>
+            <h3>ManbijTech - المانيا</h3>
+            <p>
+              منصة لخدمات صيانة الهواتف المحمولة في ألمانيا، بواجهة مستخدم سلسة.
+            </p>
+            <a
+              href="https://www.manbijtech.de/"
+              target="_blank"
+              rel="noopener"
+              class="project-link"
+              >زيارة الموقع ←</a
+            >
+          </article>
+          <article class="project-card">
+            <div class="project-top">
+              <span class="tag-pill">دفع إلكتروني</span>
+            </div>
+            <h3>PotiPay</h3>
+            <p>
+              منصة حلول دفع إلكتروني آمنة مع تكامل بوابات دفع وواجهات برمجية
+              فعّالة.
+            </p>
+            <a
+              href="https://potipay.com/"
+              target="_blank"
+              rel="noopener"
+              class="project-link"
+              >زيارة الموقع ←</a
+            >
+          </article>
+          <article class="project-card">
+            <div class="project-top">
+              <span class="tag-pill">توصيل طلبات</span>
+            </div>
+            <h3>PotiGo</h3>
+            <p>نظام متكامل لإدارة التوصيل مع تطبيقات للمندوبين والعملاء.</p>
+            <a
+              href="https://play.google.com/store/apps/details?id=com.potigo.client&hl=ar"
+              target="_blank"
+              rel="noopener"
+              class="project-link"
+              >حمل تطبيق PotiGo ←</a
+            >
+          </article>
+
+          <article class="project-card">
+            <div class="project-top"><span class="tag-pill">محاسبة</span></div>
+            <h3>AWD-SY</h3>
+            <p>
+              برنامج محاسبة وإدارة مالية موجّه للشركات، بتصميم قواعد بيانات
+              محسّن.
+            </p>
+            <a
+              href="https://awd-sy.com/"
+              target="_blank"
+              rel="noopener"
+              class="project-link"
+              >زيارة الموقع ←</a
+            >
+          </article>
+          <article class="project-card">
+            <div class="project-top">
+              <span class="tag-pill">مدرسة مدعومة ب AI</span>
+            </div>
+            <h3>Allam-ai</h3>
+            <p>
+              دروس خصوصية لطلاب المراحل الانتقالية و طلاب الجامعات مدعوم بالذكاء
+              الصناعي بحيث يساعد الطالب بكل المهام والفقرات التي لم يفهمها او
+              يلخص له النقاط الاساسية او اي شيء اخر.
+            </p>
+            <a
+              href="https://allam-ai.com/"
+              target="_blank"
+              rel="noopener"
+              class="project-link"
+              >زيارة الموقع ←</a
+            >
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- التعليم -->
+    <section class="section" id="education">
+      <div class="container">
+        <div class="section-head">
+          <span class="kicker">التعليم</span>
+          <h2>خلفيتي الدراسية</h2>
+        </div>
+        <div class="edu-grid">
+          <div class="edu-card">
+            <span class="year">2010 — 2012</span>
+            <h3>المعهد التقاني الهندسي — حلب</h3>
+            <p>
+              دراسة أساسيات الهندسة التقانية مع تركيز على المهارات التطبيقية
+              العملية.
+            </p>
+          </div>
+          <div class="edu-card">
+            <span class="year">2014 — الآن</span>
+            <h3>تعلّم ذاتي — البرمجة</h3>
+            <p>
+              تعلّم مستقل للبرمجة مع تركيز على تطوير الويب، وبناء خبرة عميقة في
+              Laravel والتقنيات الحديثة عبر مشاريع عملية.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- التواصل -->
+    <section class="section alt" id="contact">
+      <div class="container">
+        <div class="section-head">
+          <span class="kicker">تواصل</span>
+          <h2>لنبنِ شيئاً معاً</h2>
+        </div>
+        <div class="contact-grid">
+          <div class="contact-info">
+            <a class="contact-row" href="mailto:abdulnafea904@gmail.com">
+              <span class="c-icon">✉</span>
+              <div>
+                <strong>البريد الإلكتروني</strong
+                ><small>abdulnafea904@gmail.com</small>
+              </div>
+            </a>
+            <a class="contact-row" href="tel:+963940993529">
+              <span class="c-icon">☎</span>
+              <div><strong>الهاتف</strong><small>+963 940 993 529</small></div>
+            </a>
+            <a
+              class="contact-row"
+              href="https://linkedin.com/in/abdulnafea"
+              target="_blank"
+              rel="noopener"
+            >
+              <span class="c-icon">in</span>
+              <div>
+                <strong>LinkedIn</strong
+                ><small>linkedin.com/in/abdulnafea</small>
+              </div>
+            </a>
+            <a
+              class="contact-row"
+              href="https://github.com/alsa7err90"
+              target="_blank"
+              rel="noopener"
+            >
+              <span class="c-icon">⌨</span>
+              <div>
+                <strong>GitHub</strong><small>github.com/alsa7err90</small>
+              </div>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="container footer-inner">
+        <span>© 2026 عبد النافع محمد — جميع الحقوق محفوظة</span>
+        <a href="#home" class="to-top">↑ لأعلى</a>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
 </html>
